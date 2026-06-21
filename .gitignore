@@ -1,10 +1,15 @@
 # Node.js dependencies
 node_modules/
+.pnp
+.pnp.js
 
 # Production build artifacts
 dist/
 dist-ssr/
 build/
+
+# Testing
+/coverage
 
 # Vite local files
 *.local
