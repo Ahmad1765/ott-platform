@@ -19,11 +19,12 @@ A beautifully designed, high-performance streaming service interface. Built with
 
 ## 📖 Project Overview
 
-The **OTT Platform** is an open-source frontend application that mimics the user experience of top-tier streaming services (like Netflix, Hulu, or Disney+). It exists to provide a solid foundational template for developers looking to build media-rich, responsive web applications. 
+The **OTT Platform** is an open-source frontend application that mimics the user experience of top-tier streaming services (like Netflix, Hulu, or Disney+). It exists to provide a solid foundational template for developers looking to build media-rich, responsive web applications.
 
 Whether you're looking for a starter template for a video streaming service or a modern React learning resource, this repository provides a clean, maintainable architecture.
 
 ### Key Value Proposition
+
 - ⚡ **Lightning Fast**: Powered by Vite and React 19.
 - 🎨 **Premium UI/UX**: Designed with smooth animations and a responsive, mobile-first approach.
 - 🔍 **Instant Search**: Real-time filtering of movies and TV shows.
@@ -43,31 +44,32 @@ Whether you're looking for a starter template for a video streaming service or a
 
 ## 📸 Screenshots
 
-*(Replace placeholder images with actual project screenshots)*
+_(Replace placeholder images with actual project screenshots)_
 
-| Home Page | Search Interface |
-| :---: | :---: |
+|                                               Home Page                                                |                                                  Search Interface                                                  |
+| :----------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------: |
 | <img src="https://via.placeholder.com/600x350?text=Home+Page+Screenshot" alt="Home Page" width="400"/> | <img src="https://via.placeholder.com/600x350?text=Search+Results+Screenshot" alt="Search Interface" width="400"/> |
-| *Hero section and categorized scrolling rows.* | *Real-time dynamic search results grid.* |
+|                             _Hero section and categorized scrolling rows._                             |                                      _Real-time dynamic search results grid._                                      |
 
 ---
 
 ## 🛠 Tech Stack
 
-| Category | Technology | Description |
-| --- | --- | --- |
-| **Framework** | [React 19](https://react.dev/) | Core UI library for building component-driven interfaces. |
-| **Build Tool** | [Vite](https://vitejs.dev/) | Next-generation frontend tooling for ultra-fast HMR and building. |
-| **Routing** | [React Router v7](https://reactrouter.com/) | Declarative routing for Single-Page Applications. |
-| **Icons** | [Lucide React](https://lucide.dev/) | Beautiful, consistent open-source icons. |
-| **Styling** | Vanilla CSS | Modular, scoped CSS files ensuring clean design separation. |
-| **Linting** | [ESLint](https://eslint.org/) | Enforces code quality and consistency. |
+| Category       | Technology                                  | Description                                                       |
+| -------------- | ------------------------------------------- | ----------------------------------------------------------------- |
+| **Framework**  | [React 19](https://react.dev/)              | Core UI library for building component-driven interfaces.         |
+| **Build Tool** | [Vite](https://vitejs.dev/)                 | Next-generation frontend tooling for ultra-fast HMR and building. |
+| **Routing**    | [React Router v7](https://reactrouter.com/) | Declarative routing for Single-Page Applications.                 |
+| **Icons**      | [Lucide React](https://lucide.dev/)         | Beautiful, consistent open-source icons.                          |
+| **Styling**    | Vanilla CSS                                 | Modular, scoped CSS files ensuring clean design separation.       |
+| **Linting**    | [ESLint](https://eslint.org/)               | Enforces code quality and consistency.                            |
 
 ---
 
 ## 🏗 Architecture Overview
 
 The application follows a standard React SPA architecture:
+
 - **`App.jsx`**: The entry point that manages global routing state and the main layout.
 - **Components Layer (`src/components/`)**: Modular, reusable UI components (`Hero`, `Row`, `Card`, `Navbar`, `Search`).
 - **Data Layer (`src/data.js`)**: A static JSON-like structure that serves as a mock backend, allowing the UI to be developed independently of API integration.
@@ -80,23 +82,27 @@ The application follows a standard React SPA architecture:
 Follow these steps to get the project running on your local machine.
 
 ### Prerequisites
+
 - [Node.js](https://nodejs.org/en/) (v18.0.0 or higher recommended)
 - npm or yarn or pnpm
 
 ### Setup Instructions
 
 1. **Clone the repository**
+
    ```bash
    git clone https://github.com/yourusername/ott-platform.git
    cd ott-platform
    ```
 
 2. **Install dependencies**
+
    ```bash
    npm install
    ```
 
 3. **Start the development server**
+
    ```bash
    npm run dev
    ```
@@ -108,27 +114,30 @@ Follow these steps to get the project running on your local machine.
 
 ## ⚙️ Configuration
 
-Currently, the application runs on mock data and does not require external API keys. 
+Currently, the application runs on mock data and does not require external API keys.
 
 However, if you plan to integrate a real backend (e.g., The Movie Database API), create a `.env` file in the root directory:
 
-| Environment Variable | Description |
-| --- | --- |
-| `VITE_API_BASE_URL` | The base URL for your backend or external API (e.g., `https://api.themoviedb.org/3`) |
-| `VITE_API_KEY` | Your secure API key |
+| Environment Variable | Description                                                                          |
+| -------------------- | ------------------------------------------------------------------------------------ |
+| `VITE_API_BASE_URL`  | The base URL for your backend or external API (e.g., `https://api.themoviedb.org/3`) |
+| `VITE_API_KEY`       | Your secure API key                                                                  |
 
-*Note: Environment variables in Vite must be prefixed with `VITE_` to be exposed to the client.*
+_Note: Environment variables in Vite must be prefixed with `VITE_` to be exposed to the client._
 
 ---
 
 ## 💻 Usage
 
 ### Local Development Workflow
+
 The development environment is optimized for speed using Vite.
+
 - Run `npm run dev` to start the local server with Hot Module Replacement (HMR).
 - Edit files in `src/` - the browser will update instantly.
 
 ### Build Commands
+
 - `npm run build`: Compiles the application for production into the `dist/` directory.
 - `npm run preview`: Bootstraps a local static web server to preview the production build.
 - `npm run lint`: Runs ESLint to check for code issues.
@@ -193,9 +202,10 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourusername)
+
+- GitHub: [@Ahmad1765](https://github.com/Ahmad1765)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/ahmad-saleemm/)
 
 ---
 
-*If you found this project helpful, please consider giving it a ⭐️!*
+_If you found this project helpful, please consider giving it a ⭐️!_
